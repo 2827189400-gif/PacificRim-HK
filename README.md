@@ -6,7 +6,7 @@ Windows 10 / 11 安装包发布仓库。
 
 **请从下载站下载（自动合并为单文件）：**
 
-https://pacificrim-hk.pages.dev/
+https://pacificrim-download.pages.dev/
 
 - 文件：`PacificRim_Setup.exe`（1,619,362,303 字节 / 约 1.62 GB）
 - SHA-256：`E8C45A8A447C70FE4671AF9609164FE975F00B087CE620D096664FA83D4BD819`
